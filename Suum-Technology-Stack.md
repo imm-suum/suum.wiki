@@ -10,7 +10,8 @@ CSS
 Javascrtipt
 - REACT.js
     - JSX
-    - Components 
+    - Components
+- Lottie for animation
 
 ### Back End
 Node.js
