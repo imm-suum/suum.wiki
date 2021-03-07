@@ -1,18 +1,18 @@
 Below is the Draft for data schema for the Mongo DB
 
 **User Collections**
-`User Object: {
-_id: (generated id by Mongo)
-Name: “string”
-Password: “string”
-Email: “string”
-Notifications: boolean
 
-Habits:  [
-habit_id(id_string),
-habit_id(id_string)
-]
-}`
+`User Object: {`
+`_id: (generated id by Mongo)`
+`Name: “string”`
+`Password: “string”`
+`Email: “string”`
+`Notifications: boolean`
+`Habits:  [`
+`habit_id(id_string),`
+`habit_id(id_string)`
+`]`
+`}`
 
 
 
